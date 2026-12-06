@@ -1,0 +1,18 @@
+{
+  "name": "ai-switch",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "One script tag that lets an app made for Claude on claude.ai use DeepSeek, Grok or another AI anywhere else.",
+  "scripts": {
+    "build": "tsc --noEmit && vite build",
+    "test": "vitest run",
+    "try-vocab": "npm run build && node scripts/try-vocab.mjs"
+  },
+  "devDependencies": {
+    "jsdom": "^30.1.2",
+    "typescript": "^7.0.2",
+    "vite": "^8.3.3",
+    "vitest": "^5.0.3"
+  }
+}

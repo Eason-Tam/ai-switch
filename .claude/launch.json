@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "try-vocab",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": ["vite", "try/vocab", "--port", "5190", "--strictPort"],
+      "port": 5190
+    }
+  ]
+}
